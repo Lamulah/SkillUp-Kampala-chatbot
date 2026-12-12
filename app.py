@@ -7,9 +7,8 @@ question = st.text_input('what would you like to know about SkillUp Kampala?')
 
 if question:
   q = question.lower ()
- if 'course' in q:
-
-    st.write('SkillUp  Kampala offers digital and vocational training courses.')
+if 'course' in q:
+   st.write('SkillUp  Kampala offers digital and vocational training courses.')
 elif 'funded' in q or 'fees' in q:
    st.write('SkillUp Kampala offers fully funded training programmes.')
  elif 'duration' in q or 'months' in q:
