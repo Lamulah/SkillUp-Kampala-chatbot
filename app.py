@@ -18,4 +18,4 @@ if question:
   elif 'vocational' in q or 'tailoring' in q or 'hairdressing' in q:
       st.write('vocational courses include Shoemaking, Fashion and Design, Hairdressing and Tailoring.')
   else:
-     st.write('sorry,i don't understand that question yet. please ask about courses, funding, duration or admissions.')
+    st.write("sorry,idon't understand that question yet.Please ask about courses,funding,duration or admission.")
